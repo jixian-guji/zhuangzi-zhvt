@@ -38,7 +38,7 @@
 \NewDocumentCommand { \pian } { mm } {
   \par
   \skip_horizontal:n { \l__zhvt_font_size_dim * 2 }
-  { \color{gongqianghong}\fontsize{21pt}{27.2pt}\selectfont #1 }
+  { \color{gongqianghong}\fontsize{21pt}{27.2pt}\selectfont \vphantom{\fontsize{27.2pt}{14.4mm}\selectfont 國}#1 }
   \par
   \tl_set:Nn \l__zhvt_chapter_title_tl { #2 }
   \tl_set:Nn \l_tmpc_tl { #1 }
